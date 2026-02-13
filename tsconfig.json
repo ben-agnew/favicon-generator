@@ -1,0 +1,3 @@
+{
+  "extends": "@favicon-generator/config/tsconfig.base.json"
+}
